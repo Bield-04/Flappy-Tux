@@ -1,4 +1,4 @@
-# Flappy Bolsonaro
+# Flappy Tux
 
 Um jogo simples desenvolvido em Lua com o framework LÖVE (Love2D). O jogador controla um personagem que deve atravessar os obstáculos sem colidir com eles ou sair dos limites da tela.
 
